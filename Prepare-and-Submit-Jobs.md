@@ -8,7 +8,7 @@
 
 2. Get a grid proxy (lasts for 7 days by default, then you must renew it), make a CMSSW tarball, and copy it to EOS:
     ```bash
-    ./checkVomsTar.sh -i root://cmseos.fnal.gov//store/user/lpcsusyhad/SusyRA2Analysis2015/Run2ProductionV20/`whoami`
+    ./checkVomsTar.sh -i root://cmseos.fnal.gov//store/user/lpcdarkqcd/boosted/signal_production_3Dscan/`whoami`
     ```
 
 3. Prepare and submit the assigned jobs:
