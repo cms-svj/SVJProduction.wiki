@@ -8,11 +8,11 @@ You will only need to do this once per cluster. If you are on CMS Connect, remem
     ```bash
     mkdir -p /scratch/`whoami`/; cd /scratch/`whoami`/
     ```
-3. Follow the SVJProduction installation [instructions](https://github.com/cms-svj/SVJProduction?tab=readme-ov-file#setup):
+3. Follow the SVJProduction installation [instructions](https://github.com/cms-svj/SVJProduction?tab=readme-ov-file#setup), being sure to install all the HLT releases:
     ```bash
     wget https://raw.githubusercontent.com/cms-svj/SVJProduction/Run2_UL/setup.sh
     chmod +x setup.sh
-    ./setup.sh
+    ./setup.sh -t
     cd CMSSW_10_6_29_patch1/src
     cmsenv
     cd SVJ/Production
