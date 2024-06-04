@@ -13,6 +13,6 @@
 
 3. Prepare and submit the assigned jobs:
     ```bash
-    ./scratch/pedrok/boostedProduction/prodconfig.sh
+    /scratch/pedrok/boostedProduction/prodconfig.sh
     ```
     Submitting jobs on CMS Connect may be slow. Do not worry if it takes longer than you expect.
