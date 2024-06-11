@@ -21,6 +21,16 @@ You will only need to do this once per cluster. If you are on CMS Connect, remem
     ```bash
     voms-proxy-init -voms cms --valid 168:00
     ```
+5. Check that the grid proxy can be found:
+    ```bash
+    echo $X509_USER_PROXY
+    ```
+    If this command doesn't print any output, do the following:
+    ```bash
+    mkdir -p ~/tmp
+    export X509_USER_PROXY=~/tmp/x509up
+    ```
+    then repeat step 4. You may want to put the line `export X509_USER_PROXY=~/tmp/x509up` in your `.bashrc` or `.bash_profile`.
 
 ## FAQs ##
 ### What if I've already setup my CMSSW release and now there are updates to the SVJProduction and/or CondorProduction software? ###
