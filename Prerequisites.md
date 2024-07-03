@@ -24,7 +24,7 @@ In addition, the user is expected to ...
    git clone https://github.com/FNALLPC/lpc-scripts
    ```
    then add the following line to your `.bashrc`:
-   ```
+   ```bash
    source ~/lpc_scripts/call_host.sh
    ```
 
