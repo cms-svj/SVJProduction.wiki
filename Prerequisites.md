@@ -31,8 +31,9 @@ In addition, the user is expected to ...
 People who have been working on CMS for a while will have most of this setup already. Everyone else should follow the applicable directions in the [['Account Procurement'|Home#account-procurement]] section of the wiki.
 
 There are some CMS Connect specific setup procedures:
-1. Make sure the file `~/.ciconnect/defaultproject` exists and that it contains the project associated to your institute. For instance, a person working at CU Boulder would list `cms.org.colorado`. An alternate project could be `cms.org.connect`. in some cases you may need to make the `~/.ciconnect` folder.
-2. Please add the following line in your .bashrc file:
+1. Multi-factor authentication (MFA) is now required for ssh access. If you have not set this up yet: go to https://cms.ci-connect.net/, log in, go to "Profile" and follow the instructions in the bottom left. Wait 10-15 minutes for the server to update, and then make sure you can log in with the code.
+2. Make sure the file `~/.ciconnect/defaultproject` exists and that it contains the project associated to your institute. For instance, a person working at CU Boulder would list `cms.org.colorado`. An alternate project could be `cms.org.connect`. in some cases you may need to make the `~/.ciconnect` folder.
+3. Please add the following line in your .bashrc file:
     ```bash
     export X509_USER_PROXY=$HOME/tmp/x509up
     ```
