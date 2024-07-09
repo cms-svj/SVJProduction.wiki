@@ -18,7 +18,7 @@ In addition, the user is expected to ...
     crab checkwrite --site=T3_US_FNALLPC --lfn=/store/group/lpcdarkqcd
     ```
     If this does not run successfully, then you may have to make a request to map your grid certificate to FNAL. You can find directions on how to do this [here](https://uscms.org/uscms_at_work/computing/LPC/usingEOSAtLPC.shtml#checkEOS).
-6. install the `call_host` software as follows:
+6. install the `call_host` software (on whatever cluster will be used to submit jobs: cmslpc, CMS connect, etc.) as follows:
    ```bash
    cd ~/
    git clone https://github.com/FNALLPC/lpc-scripts
@@ -27,6 +27,7 @@ In addition, the user is expected to ...
    ```bash
    source ~/lpc_scripts/call_host.sh
    ```
+   then log out and log back in.
 
 People who have been working on CMS for a while will have most of this setup already. Everyone else should follow the applicable directions in the [['Account Procurement'|Home#account-procurement]] section of the wiki.
 
