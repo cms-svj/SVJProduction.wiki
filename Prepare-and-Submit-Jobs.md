@@ -1,7 +1,7 @@
 1. Log into CMS Connect and go to your working area, inside the RHEL7 container (replace [username] with your CMS Connect username):
     ```bash
     ssh [username]@login-el7.uscms.org
-    cmssw-el7 --bind `readlink $HOME` --bind /scratch --bind /cvmfs -- /bin/bash
+    cmssw-el7 --bind `readlink -f $HOME` --bind /scratch --bind /ospool --bind /cvmfs -- /bin/bash
     cd /scratch/`whoami`/CMSSW_10_6_29_patch1/src/
     cmsenv
     cd SVJ/Production/batch
