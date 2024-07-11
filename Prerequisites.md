@@ -25,7 +25,7 @@ In addition, the user is expected to ...
    ```
    then add the following line to your `.bashrc`:
    ```bash
-   source ~/lpc_scripts/call_host.sh
+   source ~/lpc-scripts/call_host.sh
    ```
    then log out and log back in.
 
