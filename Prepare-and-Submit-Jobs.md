@@ -6,6 +6,7 @@
     cmsenv
     cd SVJ/Production/batch
     ```
+    (If `condor` commands are not working, you may need to use `/bin/bash -l` at the end of the `cmssw-el7` command.)
 
 2. Get a grid proxy (lasts for 7 days by default, then you must renew it), make a CMSSW tarball, and copy it to EOS:
     ```bash
