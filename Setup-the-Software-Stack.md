@@ -1,4 +1,4 @@
-You will only need to do this once per cluster. If you are on CMS Connect, remember that files on the /local-scratch disk will be removed if they are unused for 30 days.
+You will only need to do this once per cluster. If you are on CMS Connect, remember that files on the `/scratch` disk will be removed if they are unused for 30 days.
 
 1. Log into CMS Connect (replace [username] with your CMS Connect username):
     ```bash
