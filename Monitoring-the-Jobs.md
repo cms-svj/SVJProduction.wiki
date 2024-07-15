@@ -1,7 +1,7 @@
 1. Log into CMS Connect and go to your working area, but do *not* enter a container and do *not* call `cmsenv` (replace [username] with your CMS Connect username):
     ```bash
     ssh [username]@login-el7.uscms.org
-    cd /local-scratch/`whoami`/CMSSW_10_6_29_patch1/src/SVJ/Production/batch
+    cd /scratch/`whoami`/CMSSW_10_6_29_patch1/src/SVJ/Production/batch
     ```
 2. As often as you prefer (at least several times per day), check on the status of the jobs:
     ```bash
