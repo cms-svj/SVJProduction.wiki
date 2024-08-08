@@ -6,7 +6,7 @@ You will only need to do this once per cluster. If you are on CMS Connect, remem
     ```
 2. Enter the RHEL7 container:
     ```bash
-    cmssw-el7 --bind `readlink -f $HOME` --bind /scratch --bind /ospool --bind /cvmfs -- /bin/bash
+    cmssw-el7 --env "PERL5LIB=" --bind `readlink -f $HOME` --bind /scratch --bind /ospool --bind /cvmfs -- /bin/bash
     ```
 3. Make a working directory:
     ```bash
