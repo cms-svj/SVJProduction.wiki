@@ -26,6 +26,9 @@
 <details>
 <summary>t-channel search:</summary>
 
+Check back soon for updated instructions!
+
+<!--
 2. Get a grid proxy (lasts for 7 days by default, then you must renew it), make a CMSSW tarball, and copy it to EOS:
     ```bash
     ./checkVomsTar.sh -i root://cmseos.fnal.gov//store/user/lpcdarkqcd/tchannel_UL/signal_production_2Dscans/`whoami`
@@ -36,5 +39,6 @@
     /scratch/pedrok/tchanProduction/prodconfigt.sh
     ```
     Submitting jobs on CMS Connect may be slow. Do not worry if it takes longer than you expect.
+//-->
 </details>
 
