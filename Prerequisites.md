@@ -2,12 +2,12 @@ The quick-start guide will assume that the user has certain accounts and has per
 1. CERN Nice
 2. Fermilab LPC with `lpcdarkqcd` EOS group access
 3. GitHub
-4. CMS Connect (optional)
+4. CMS Connect
 
 In addition, the user is expected to ...
 1. be registered in the CMS VO
 2. have a CERN grid certificate
-3. have installed said certificate on whatever server from which they plan to submit jobs (i.e. CMS Connect). Direction on how to install a .p12 certificate file can be found in [Section 5.1](https://twiki.cern.ch/twiki/bin/view/CMSPublic/WorkBookStartingGrid#ObtainingCert) of the CMS Offline WorkBook. If you are installing your certificate on CMS Connect (login-el7.uscms.org), then you can follow the directions in the [CMS Connect Handbook](https://ci-connect.atlassian.net/wiki/spaces/CMS/pages/23691271/Proxy+Certificates).
+3. have installed said certificate on the server from which they plan to submit jobs (i.e. CMS Connect). Direction on how to install a .p12 certificate file can be found in [Section 5.1](https://twiki.cern.ch/twiki/bin/view/CMSPublic/WorkBookStartingGrid#ObtainingCert) of the CMS Offline WorkBook. If you are installing your certificate on CMS Connect (login-el7.uscms.org), then you can follow the directions in the [CMS Connect Workbook](https://twiki.cern.ch/twiki/bin/view/CMSPublic/WorkBookCMSConnect#Setting_up_your_proxy_certificat).
 4. have uploaded an ssh key from the working server (i.e. CMS Connect) to GitHub
 5. make sure you have permission to write to the `lpcdarkqcd` FNAL EOS area. First, you will want to make sure you are a part of the `lpcdarkqcd` group. To do so, run the following command (from the LPC cluster):
     ```bash
@@ -32,9 +32,8 @@ In addition, the user is expected to ...
 People who have been working on CMS for a while will have most of this setup already. Everyone else should follow the applicable directions in the [['Account Procurement'|Home#account-procurement]] section of the wiki.
 
 There are some CMS Connect specific setup procedures:
-1. Multi-factor authentication (MFA) is now required for ssh access. If you have not set this up yet: go to https://cms.ci-connect.net/, log in, go to "Profile" and follow the instructions in the bottom left. Wait 10-15 minutes for the server to update, and then make sure you can log in with the code.
-2. Make sure the file `~/.ciconnect/defaultproject` exists and that it contains the project associated to your institute. For instance, a person working at CU Boulder would list `cms.org.colorado`. An alternate project could be `cms.org.connect`. in some cases you may need to make the `~/.ciconnect` folder.
-3. Please add the following line in your .bashrc file:
+1. Make sure the file `~/.ciconnect/defaultproject` exists and that it contains the project associated to your institute. For instance, a person working at CU Boulder would list `cms.org.colorado`. An alternate project could be `cms.org.connect`. in some cases you may need to make the `~/.ciconnect` folder.
+2. Please add the following line in your .bashrc file:
     ```bash
     export X509_USER_PROXY=$HOME/tmp/x509up
     ```
