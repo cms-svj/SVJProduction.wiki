@@ -34,7 +34,7 @@ You will only need to do this once per cluster. If you are on CMS Connect, remem
     mkdir -p ~/tmp
     export X509_USER_PROXY=~/tmp/x509up
     ```
-    then repeat step 4. You should put the line `export X509_USER_PROXY=~/tmp/x509up` in your `.bashrc` or `.bash_profile` (as described in [Prerequisites](https://github.com/cms-svj/SVJProduction/wiki/Prerequisites)).
+    then repeat step 5. You should put the line `export X509_USER_PROXY=~/tmp/x509up` in your `.bashrc` or `.bash_profile` (as described in [Prerequisites](https://github.com/cms-svj/SVJProduction/wiki/Prerequisites)).
 
 ## FAQs ##
 ### What if I've already setup my CMSSW release and now there are updates to the SVJProduction and/or CondorProduction software? ###
