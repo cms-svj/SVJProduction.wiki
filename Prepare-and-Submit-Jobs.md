@@ -36,7 +36,7 @@ Check back soon for updated instructions!
 
 3. Prepare and submit the assigned jobs:
     ```bash
-    /scratch/pedrok/tchanProduction/prodconfigt.sh
+    /scratch/pedrok/tchanProductionExt/prodconfigt_ext.sh
     ```
     Submitting jobs on CMS Connect may be slow. Do not worry if it takes longer than you expect.
 //-->
