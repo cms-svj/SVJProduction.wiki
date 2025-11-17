@@ -13,7 +13,7 @@ In addition, the user is expected to ...
     ```bash
     getent group | grep "lpcdarkqcd:" | grep -o `whoami`
     ```
-    If you are not part of the `lpcdarkqcd` group, then you will need to make a request on the [LPC Service Portal](https://fermi.service-now.com/lpc/?id=lpc_index). Click on the "Modify Account on LPC Collaborative Group: Add/Remove Account to LPC Collaborative Group" link and fill out the form. Once you are added to the group, run the following command to make sure you have permission to write to the group area.
+    If you are not part of the `lpcdarkqcd` group, then you will need to make a request on the [LPC Service Portal](https://fermi.servicenowservices.com/lpc/?id=lpc_index). Click on the "Modify Account on LPC Collaborative Group: Add/Remove Account to LPC Collaborative Group" link and fill out the form. Once you are added to the group, run the following command to make sure you have permission to write to the group area.
     ```bash
     crab checkwrite --site=T3_US_FNALLPC --lfn=/store/group/lpcdarkqcd
     ```
