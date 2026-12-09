@@ -38,3 +38,17 @@
     Submitting jobs on CMS Connect may be slow. Do not worry if it takes longer than you expect.
 </details>
 
+<details>
+<summary>scouting search:</summary>
+
+2. Get a grid proxy (lasts for 7 days by default, then you must renew it), make a CMSSW tarball, and copy it to EOS:
+    ```bash
+    ./checkVomsTar.sh -i root://cmseos.fnal.gov//store/user/lpcdarkqcd/scouting_UL/signal_production_2Dscans/`whoami`
+    ```
+
+3. Prepare and submit the assigned jobs:
+    ```bash
+    /scratch/pedrok/scoutingProduction/prodconfig_scouting.sh
+    ```
+    Submitting jobs on CMS Connect may be slow. Do not worry if it takes longer than you expect.
+</details>
